@@ -1,0 +1,114 @@
+/*
+Theme Name: Professional Theme 1
+Theme URI: https://github.com/[yourusername]/wp-professional-theme-1
+Author: Your Name
+Author URI: https://yourwebsite.com
+Description: Clean, modern WordPress theme for professional services. Perfect for portfolios, agencies, and business websites. Responsive design with Home, About, Services, Contact pages.
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: professional-theme-1
+Tags: professional, business, services, portfolio, responsive, clean, modern, agency
+*/
+
+/* Basic resets and typography */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #333;
+  background-color: #fafafa;
+}
+
+a {
+  color: #0073aa;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #005177;
+}
+
+/* Header styles */
+.site-header {
+  background-color: #222;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.site-header h1 {
+  margin: 0;
+  font-size: 2.5em;
+}
+
+/* Navigation menu styles - horizontal */
+.site-navigation {
+  background-color: #0073aa;
+  padding: 10px 0;
+}
+
+.site-navigation ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.site-navigation li {
+  margin: 0 15px;
+}
+
+.site-navigation a {
+  color: white;
+  font-weight: bold;
+  text-transform: uppercase;
+  text-decoration: none;
+  padding: 5px 10px;
+  display: block;
+  transition: background-color 0.3s ease;
+}
+
+.site-navigation a:hover {
+  background-color: #005177;
+  border-radius: 3px;
+}
+
+/* Main content styles */
+.content {
+  max-width: 960px;
+  margin: 30px auto;
+  padding: 0 20px 80px; /* extra space at bottom so footer doesn't overlap */
+}
+
+h2 {
+  color: #0073aa;
+}
+
+/* Footer fixed at bottom */
+.site-footer {
+  background-color: #222;
+  color: white;
+  padding: 15px;
+  text-align: center;
+  font-size: 0.9em;
+
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+/* Responsive adjustments for small screens */
+@media (max-width: 600px) {
+  .site-navigation ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .site-navigation li {
+    margin: 8px 0;
+  }
+}
