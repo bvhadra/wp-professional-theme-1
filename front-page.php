@@ -5,6 +5,7 @@ get_header(); ?>
 <div class="content">
 
   <section class="hero">
+    <h2>Welcome To Professional Theme X</h2>
     <h2>Professional Services for Modern Business</h2>
     <p>Partner with a team that helps you plan, build, and support the digital tools your business relies on.</p>
     <p>We specialise in Consulting, Development, and Ongoing Support so you can focus on growth, not tech headaches.</p>

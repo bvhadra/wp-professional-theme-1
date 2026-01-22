@@ -9,7 +9,7 @@
   <header class="site-header">
   <h1>
     <a href="<?php echo esc_url( home_url( '/' ) ); ?>" style="color: white; text-decoration: none;">
-      Professional Theme 1
+      Professional Theme X
     </a>
   </h1>
 </header>
